@@ -1,6 +1,6 @@
 {
-  "versao": "1.1.1",
-  "url": "https://github.com/andrem310/nf-manager-releases/releases/download/v1.1.1/NF.Manager.1.1.1.apk",
-  "sha256": "e8e47049fe52b9be1e9cb930adacd884646d200f26bcefe4eb8b62c65b3a02c1",
-  "notas": "Formulários em partes acima de 50 notas + limpeza + pastas organizadas"
+  "versao": "1.1.3",
+  "url": "https://github.com/andrem310/nf-manager-releases/releases/download/v1.1.3/NF.Manager.1.1.3.apk",
+  "sha256": "63ee8983baac33e76afcf0731f4442239ffecaf4462e7126d420089bd7377535",
+  "notas": "Nº do chamado (OS) no relatório + assinatura de release"
 }
