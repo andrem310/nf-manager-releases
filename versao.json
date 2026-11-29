@@ -1,6 +1,6 @@
 {
-  "versao": "1.1.3",
-  "url": "https://github.com/andrem310/nf-manager-releases/releases/download/v1.1.3/NF.Manager.1.1.3.apk",
-  "sha256": "63ee8983baac33e76afcf0731f4442239ffecaf4462e7126d420089bd7377535",
-  "notas": "Nº do chamado (OS) no relatório + assinatura de release"
+  "versao": "1.1.4",
+  "url": "https://github.com/andrem310/nf-manager-releases/releases/download/v1.1.4/NF.Manager.1.1.4.apk",
+  "sha256": "4fe5fc29c40fefc0824fa8bb19c7aeb89d27c2dc21991d7bc492cb104f7c7af3",
+  "notas": "Backup agora guarda os Dados do relatório"
 }
