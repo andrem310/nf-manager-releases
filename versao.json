@@ -1,6 +1,6 @@
 {
-  "versao": "1.1.6",
-  "url": "https://github.com/andrem310/nf-manager-releases/releases/download/v1.1.6/NF.Manager.1.1.6.apk",
-  "sha256": "a2c508c728c8b6cc8f756c7d8585376559d69511c103d242d71f3b3a5d962e5f",
-  "notas": "Correcao da area segura (barra de navegacao com 3 botoes)"
+  "versao": "1.1.7",
+  "url": "https://github.com/andrem310/nf-manager-releases/releases/download/v1.1.7/Fechou.1.1.7.apk",
+  "sha256": "f672b9766b0092c443d7200ee982038528999b02fcac1663d2998ba7c3b3184c",
+  "notas": "Novo nome Fechou! + rodape no PDF + correcao da coluna Data"
 }
